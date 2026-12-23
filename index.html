@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitApp, app de treino para Android e iOS</title>
+<meta name="description" content="FitApp: planos de treino, registo de séries, nutrição e 42 exercícios com animação 3D. App para Android e iOS, em desenvolvimento.">
+<meta name="theme-color" content="#151517">
+<link rel="canonical" href="https://carlosmendes67.github.io/site-fitapp/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="FitApp, app de treino para Android e iOS">
+<meta property="og:description" content="Planos de treino, registo de séries, nutrição e 42 exercícios com animação 3D. Em desenvolvimento.">
+<meta property="og:url" content="https://carlosmendes67.github.io/site-fitapp/">
+<meta property="og:image" content="https://carlosmendes67.github.io/site-fitapp/img/partilha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Figura 3D a fazer agachamento com barra, com os quadríceps a vermelho">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/BarlowCondensed_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="stage">
+  <div class="wrap top">
+    <span class="name" translate="no">FitApp</span>
+    <nav aria-label="Principal">
+      <a href="#app">A app</a>
+      <a href="#estado">Estado</a>
+      <a href="https://www.linkedin.com/in/carlos-mendes67">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="stage">
+  <div class="wrap hero">
+    <div class="intro">
+      <h1>Vê o músculo que cada exercício trabalha</h1>
+      <p>App de treino para Android e iOS, em desenvolvimento.</p>
+      <a class="button" href="#app">Ver a app por dentro</a>
+    </div>
+    <div class="figure">
+      <picture>
+        <source id="parado" media="(prefers-reduced-motion: reduce)" srcset="anim/back-squat-a.webp">
+        <img id="figura" src="anim/back-squat.webp" width="900" height="600" fetchpriority="high" alt="Figura 3D a fazer agachamento com barra, com os quadríceps a vermelho">
+      </picture>
+    </div>
+    <fieldset class="pick">
+      <legend>Escolhe um músculo</legend>
+      <div class="chips">
+        <label><input type="radio" name="musculo" value="back-squat" checked><span>Quadríceps</span></label>
+        <label><input type="radio" name="musculo" value="barbell-bench-press"><span>Peito</span></label>
+        <label><input type="radio" name="musculo" value="barbell-row"><span>Costas</span></label>
+        <label><input type="radio" name="musculo" value="overhead-press"><span>Ombros</span></label>
+        <label><input type="radio" name="musculo" value="barbell-curl"><span>Bíceps</span></label>
+        <label><input type="radio" name="musculo" value="hip-thrust"><span>Glúteos</span></label>
+      </div>
+    </fieldset>
+    <div class="now">
+      <div aria-live="polite"><b id="nome">Agachamento com barra</b><span id="tambem">Também trabalha isquiotibiais e glúteos</span></div>
+      <button class="pause" id="pausa" type="button">Parar</button>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="app">
+  <div class="wrap split">
+    <div>
+      <h2>Regista cada série durante o treino</h2>
+      <p class="text">Escreves o peso e as repetições e marcas a série como feita. As linhas já vêm preenchidas com o que está no plano.</p>
+      <ul class="facts">
+        <li><h3>O descanso começa sozinho</h3><p>Ao marcar uma série, a contagem arranca com o tempo definido para esse exercício.</p></li>
+        <li><h3>O treino não se perde</h3><p>Fica guardado no telemóvel, mesmo que feches a app a meio.</p></li>
+        <li><h3>Os recordes são calculados no fim</h3><p>Peso mais alto, mais repetições, melhor série e uma estimativa do máximo numa repetição.</p></li>
+      </ul>
+    </div>
+    <img class="screen phone" src="img/treino.webp" width="780" height="1688" loading="lazy" alt="Ecrã do treino a decorrer: supino com barra, duas de três séries feitas com 60 kg e o descanso a contar">
+  </div>
+</section>
+
+<section class="band surface">
+  <div class="wrap split library">
+    <div>
+      <h2>42 exercícios explicados passo a passo</h2>
+      <p class="text">Procura pelo nome ou filtra por músculo, equipamento e nível. Cada exercício tem os passos, os erros comuns e alternativas.</p>
+      <p class="text">Os textos existem em português e em inglês. A app segue a língua do telemóvel.</p>
+    </div>
+    <img class="screen" src="img/exercicios.webp" width="780" height="1688" loading="lazy" alt="Lista de exercícios com pesquisa, filtro por músculo e uma miniatura da figura 3D em cada linha">
+    <img class="screen down" src="img/exercicio.webp" width="780" height="1558" loading="lazy" alt="Página do agachamento com barra: animação, músculos trabalhados e os passos para o fazer">
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split left">
+    <div>
+      <h2>O que comes, ao lado do que treinas</h2>
+      <p class="text">Escolhes o alimento e os gramas, e o diário soma calorias, proteína, hidratos e gordura. As metas são tuas: a app não sugere números.</p>
+      <p class="text">Tem 44 alimentos comuns, com valores médios da USDA, e podes criar os teus a partir do rótulo. O diário só abre depois de autorizares o uso de dados de saúde.</p>
+    </div>
+    <img class="screen phone" src="img/nutricao.webp" width="780" height="1688" loading="lazy" alt="Diário de nutrição: 1053 de 2200 kcal, barras de proteína, hidratos e gordura, e as refeições do dia">
+  </div>
+</section>
+
+<section class="band surface">
+  <div class="wrap">
+    <h2>Cada animação nasce de duas posições</h2>
+    <div class="poses">
+      <figure><img src="anim/leg-press-a.webp" width="900" height="600" loading="lazy" alt="Prensa de pernas com as pernas esticadas"><figcaption>Prensa de pernas, início</figcaption></figure>
+      <figure><img src="anim/leg-press-b.webp" width="900" height="600" loading="lazy" alt="Prensa de pernas com os joelhos dobrados"><figcaption>Prensa de pernas, fim</figcaption></figure>
+    </div>
+    <div class="under">
+      <p class="text">Um programa em Python descreve o início e o fim do exercício. O mesmo programa calcula o movimento entre os dois e o Blender desenha cada imagem.</p>
+      <p class="text">Em cada animação, o programa mede se a barra atravessa o corpo e se as mãos e os pés chegam ao sítio certo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="estado">
+  <div class="wrap">
+    <h2>Ainda não há versão para instalar</h2>
+    <p class="text">A app corre e está a ser testada no computador. Quando houver uma versão para telemóvel, a ligação fica nesta página.</p>
+    <div class="state">
+      <div>
+        <h3>Já funciona</h3>
+        <ul>
+          <li>Conta, perfil e apagar a conta com todos os dados</li>
+          <li>Planos de treino com dias, exercícios e objetivos</li>
+          <li>Registo do treino, histórico e recordes</li>
+          <li>Diário de nutrição e metas</li>
+          <li>Amigos, publicações, desafios, bloqueio e denúncias</li>
+        </ul>
+      </div>
+      <div class="todo">
+        <h3>Falta fazer</h3>
+        <ul>
+          <li>Testar em telemóveis Android e iPhone</li>
+          <li>Treinador com IA</li>
+          <li>Nome definitivo e ícone</li>
+          <li>Política de privacidade da app</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band surface">
+  <div class="wrap split">
+    <div>
+      <h2>Feita com Expo, TypeScript e Supabase</h2>
+      <p class="text">O mesmo código em React Native serve Android e iOS. Os dados ficam em PostgreSQL, com regras na própria base de dados que decidem quem pode ler e alterar cada linha.</p>
+      <p class="text">Há testes automáticos para a app (Jest) e para as regras da base de dados (pgTAP).</p>
+    </div>
+    <div>
+      <h3>Um projeto de Carlos Mendes</h3>
+      <p class="text">Técnico de suporte em Braga. Desenvolvi a FitApp com o Claude Code. O código está num repositório privado.</p>
+      <p class="text"><a href="https://www.linkedin.com/in/carlos-mendes67">Falar comigo no LinkedIn</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>© 2026 Carlos Mendes. FitApp é um nome de trabalho. Os ecrãs mostram dados de exemplo.</p>
+      <p>Esta página não usa cookies nem estatísticas. Está alojada no GitHub Pages, que pode registar o endereço IP de quem a visita.</p>
+      <p>Figura 3D criada com o MPFB (CC0). Letras Barlow Condensed e Inter (licença OFL).</p>
+    </div>
+    <nav aria-label="Outros projetos">
+      <a href="https://github.com/CarlosMendes67">GitHub</a>
+      <a href="https://carlosmendes67.github.io/site-imperium">IMPERIUM</a>
+      <a href="https://carlosmendes67.github.io/assistente-orcamentos">Assistente de Orçamentos</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+const exercicios = {
+  'back-squat': ['Agachamento com barra', 'Também trabalha isquiotibiais e glúteos', 'os quadríceps'],
+  'barbell-bench-press': ['Supino com barra', 'Também trabalha ombros e tríceps', 'o peito'],
+  'barbell-row': ['Remada com barra', 'Também trabalha bíceps e antebraços', 'as costas'],
+  'overhead-press': ['Press militar com barra', 'Também trabalha tríceps', 'os ombros'],
+  'barbell-curl': ['Curl de bíceps com barra', 'Também trabalha antebraços', 'os bíceps'],
+  'hip-thrust': ['Elevação de anca com barra', 'Também trabalha isquiotibiais', 'os glúteos'],
+};
+const $ = id => document.getElementById(id);
+const opcoes = document.querySelectorAll('[name=musculo]');
+let parado = matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('parado').remove(); // a partir daqui é o botão que decide
+
+const escolhido = () => document.querySelector('[name=musculo]:checked').value;
+function mostrar() {
+  const slug = escolhido();
+  const [nome, tambem, musculo] = exercicios[slug];
+  // a imagem parada é leve e aparece logo; a animação entra quando acabar de carregar
+  const loop = `anim/${slug}.webp`;
+  if (parado) $('figura').src = `anim/${slug}-a.webp`;
+  else if (!$('figura').src.endsWith(loop)) {
+    $('figura').src = `anim/${slug}-a.webp`;
+    const carregar = new Image();
+    carregar.onload = () => { if (!parado && slug === escolhido()) $('figura').src = loop; };
+    carregar.src = loop;
+  }
+  $('figura').alt = `Figura 3D a fazer ${nome.toLowerCase()}, com ${musculo} a vermelho`;
+  $('nome').textContent = nome;
+  $('tambem').textContent = tambem;
+  $('pausa').textContent = parado ? 'Animar' : 'Parar';
+}
+opcoes.forEach(o => o.addEventListener('change', mostrar));
+$('pausa').addEventListener('click', () => { parado = !parado; mostrar(); });
+mostrar(); // o browser pode repor a escolha anterior ao recarregar
+</script>
+</body>
+</html>
