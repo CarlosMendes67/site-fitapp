@@ -30,7 +30,7 @@ a,button,label{touch-action:manipulation;-webkit-tap-highlight-color:transparent
 .text{max-width:34em;color:var(--muted);text-wrap:pretty}
 .text+.text{margin-top:16px}
 h2+.text{margin-top:20px}
-h3+.text{margin-top:8px}
+h3+.text{margin-top:8px}.text+h3{margin-top:28px}
 .under .text{margin-top:0}
 .skip{position:absolute;left:12px;top:-80px;z-index:3;background:var(--accent);color:var(--on-accent);padding:12px 16px;border-radius:var(--radius)}
 .skip:focus{transform:translateY(92px)}
