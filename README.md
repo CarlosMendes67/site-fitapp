@@ -4,6 +4,10 @@ App de treino para Android e iOS: planos, registo de séries, nutrição, comuni
 
 Página: https://carlosmendes67.github.io/site-fitapp/
 
+<a href="https://carlosmendes67.github.io/site-fitapp/#video"><img src="img/demo-animada.webp" alt="Demonstração da FitApp: procurar um exercício, registar séries, ver o progresso e o diário de nutrição" width="300"></a>
+
+[Ver o vídeo](https://carlosmendes67.github.io/site-fitapp/#video) (28 segundos, sem som, com dados de exemplo).
+
 ## Experimentar
 
 - **Android:** [descarregar FitApp.apk](https://github.com/CarlosMendes67/site-fitapp/releases/latest/download/FitApp.apk), abrir no telemóvel e autorizar a instalação.

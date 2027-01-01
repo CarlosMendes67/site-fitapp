@@ -82,6 +82,8 @@ html:not(.js) .pick,html:not(.js) .pause{display:none}
 .split{display:grid;gap:40px var(--gap)}
 .split>*{min-width:0}
 .phone{width:100%;max-width:390px}
+.clip{padding-bottom:0}
+video{display:block;height:auto}
 .facts{list-style:none;display:grid;gap:24px;margin-top:36px;max-width:34em}
 .facts p{color:var(--muted);margin-top:4px}
 figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--muted);max-width:32em}
