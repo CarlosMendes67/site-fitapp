@@ -2,7 +2,7 @@
 
 App de treino para Android e iOS: planos, registo de séries, nutrição, comunidade e 242 exercícios com animação 3D. Em desenvolvimento.
 
-Página: https://carlosmendes67.github.io/site-fitapp/
+Página: https://carlosmendes67.github.io/site-fitapp/ ([in English](https://carlosmendes67.github.io/site-fitapp/en.html))
 
 <a href="https://carlosmendes67.github.io/site-fitapp/#video"><img src="img/demo-animada.webp" alt="Demonstração da FitApp: procurar um exercício, registar séries, ver o progresso e o diário de nutrição" width="300"></a>
 

@@ -38,8 +38,8 @@ h3+.text{margin-top:8px}.text+h3{margin-top:28px}
 /* Topo */
 .top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
 .name{font:700 30px/1 var(--display)}
-.top nav{display:flex;gap:4px clamp(12px,2.4vw,32px)}
-.top nav a{display:flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 clamp(12px,2.4vw,32px)}
+.top nav a{display:flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none;white-space:nowrap}
 
 /* Palco: o fundo é o mesmo das animações, por isso a figura não tem moldura */
 .stage{background:var(--surface)}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitApp, a workout app for Android and iOS</title>
+<meta name="description" content="FitApp: workout plans, set logging, nutrition and 242 exercises with 3D animation. For Android and iOS, in development.">
+<meta name="theme-color" content="#151517">
+<link rel="canonical" href="https://carlosmendes67.github.io/site-fitapp/en.html">
+<link rel="alternate" hreflang="pt-PT" href="https://carlosmendes67.github.io/site-fitapp/">
+<link rel="alternate" hreflang="en" href="https://carlosmendes67.github.io/site-fitapp/en.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="FitApp, a workout app for Android and iOS">
+<meta property="og:description" content="Workout plans, set logging, nutrition and 242 exercises with 3D animation. In development.">
+<meta property="og:url" content="https://carlosmendes67.github.io/site-fitapp/en.html">
+<meta property="og:image" content="https://carlosmendes67.github.io/site-fitapp/img/partilha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3D figure doing a barbell back squat, with the quads in red">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/BarlowCondensed_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Skip to content</a>
+
+<header class="stage">
+  <div class="wrap top">
+    <span class="name" translate="no">FitApp</span>
+    <nav aria-label="Main">
+      <a href="#app">App</a>
+      <a href="#estado">Status</a>
+      <a href="https://www.linkedin.com/in/carlos-mendes67">Contact</a>
+      <a href="./" hreflang="pt-PT" lang="pt-PT">Português</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="stage">
+  <div class="wrap hero">
+    <div class="intro">
+      <h1>See which muscle each exercise works</h1>
+      <p>A workout app for Android and iOS, in development.</p>
+      <a class="button" href="#app">Look inside the app</a>
+    </div>
+    <div class="figure">
+      <picture>
+        <source id="parado" media="(prefers-reduced-motion: reduce)" srcset="anim/back-squat-a.webp">
+        <img id="figura" src="anim/back-squat.webp" width="900" height="600" fetchpriority="high" alt="3D figure doing a barbell back squat, with the quads in red">
+      </picture>
+    </div>
+    <fieldset class="pick">
+      <legend>Pick a muscle</legend>
+      <div class="chips">
+        <label><input type="radio" name="musculo" value="back-squat" checked><span>Quads</span></label>
+        <label><input type="radio" name="musculo" value="barbell-bench-press"><span>Chest</span></label>
+        <label><input type="radio" name="musculo" value="barbell-row"><span>Back</span></label>
+        <label><input type="radio" name="musculo" value="overhead-press"><span>Shoulders</span></label>
+        <label><input type="radio" name="musculo" value="barbell-curl"><span>Biceps</span></label>
+        <label><input type="radio" name="musculo" value="hip-thrust"><span>Glutes</span></label>
+      </div>
+    </fieldset>
+    <div class="now">
+      <div aria-live="polite"><b id="nome">Barbell back squat</b><span id="tambem">Also works hamstrings and glutes</span></div>
+      <button class="pause" id="pausa" type="button">Stop</button>
+    </div>
+  </div>
+</section>
+
+<section class="band clip" id="video">
+  <div class="wrap split">
+    <div>
+      <h2>See the app in 28 seconds</h2>
+      <p class="text">Finding an exercise, seeing how it is done, logging sets, following the load and noting what you eat. The video uses sample data and has no sound. It shows the app in Portuguese, like the screenshots below.</p>
+    </div>
+    <video class="screen phone" src="img/demo.mp4" poster="img/demo.webp" width="720" height="1280" controls playsinline preload="none" aria-label="FitApp demo video, no sound"></video>
+  </div>
+</section>
+
+<section class="band" id="app">
+  <div class="wrap split">
+    <div>
+      <h2>Log each set as you train</h2>
+      <p class="text">You enter the weight and reps and mark the set as done. The rows are already filled in from your plan.</p>
+      <ul class="facts">
+        <li><h3>Rest starts on its own</h3><p>When you mark a set, the countdown starts with the time set for that exercise.</p></li>
+        <li><h3>Your workout is not lost</h3><p>It is saved on the phone, even if you close the app halfway through.</p></li>
+        <li><h3>Records are worked out at the end</h3><p>Heaviest weight, most reps, best set and an estimated one-rep max.</p></li>
+      </ul>
+    </div>
+    <img class="screen phone" src="img/treino.webp" width="780" height="1688" loading="lazy" alt="Workout in progress: barbell bench press, two of three sets done at 60 kg and the rest timer running">
+  </div>
+</section>
+
+<section class="band surface">
+  <div class="wrap split library">
+    <div>
+      <h2>242 exercises explained step by step</h2>
+      <p class="text">Search by name or filter by muscle, equipment and level. Each exercise has the steps, common mistakes and alternatives.</p>
+      <p class="text">The texts are in Portuguese and English. The app follows the language of your phone.</p>
+    </div>
+    <img class="screen" src="img/exercicios.webp" width="780" height="1688" loading="lazy" alt="Exercise list with search, a muscle filter and a thumbnail of the 3D figure on each row">
+    <img class="screen down" src="img/exercicio.webp" width="780" height="1558" loading="lazy" alt="Barbell back squat page: animation, muscles worked and the steps to do it">
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split left">
+    <div>
+      <h2>What you eat, next to how you train</h2>
+      <p class="text">You choose the food and the grams, and the diary adds up calories, protein, carbs and fat. You set the targets: the app does not suggest numbers.</p>
+      <p class="text">It has 44 common foods, with average values from the USDA, and you can add your own from the label. The diary opens only after you agree to the use of health data.</p>
+    </div>
+    <img class="screen phone" src="img/nutricao.webp" width="780" height="1688" loading="lazy" alt="Nutrition diary: 1053 of 2200 kcal, bars for protein, carbs and fat, and the day's meals">
+  </div>
+</section>
+
+<section class="band surface">
+  <div class="wrap">
+    <h2>Each animation starts from two positions</h2>
+    <div class="poses">
+      <figure><img src="anim/leg-press-a.webp" width="900" height="600" loading="lazy" alt="Leg press with the legs extended"><figcaption>Leg press, start</figcaption></figure>
+      <figure><img src="anim/leg-press-b.webp" width="900" height="600" loading="lazy" alt="Leg press with the knees bent"><figcaption>Leg press, end</figcaption></figure>
+    </div>
+    <div class="under">
+      <p class="text">A Python program describes the start and the end of the exercise. The same program works out the movement between them and Blender draws each frame.</p>
+      <p class="text">For each animation, the program measures whether the bar passes through the body and whether the hands and feet reach the right place.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="estado">
+  <div class="wrap">
+    <h2>Try it on your phone</h2>
+    <p class="text">It is a test version, free and without ads. It needs internet and an account. Minimum age: 16.</p>
+    <h3>Android</h3>
+    <p class="text"><a class="button" href="https://github.com/CarlosMendes67/site-fitapp/releases/latest/download/FitApp.apk">Download for Android</a></p>
+    <p class="text">It is about 180 MB. Open the file on your phone. Because the app does not come from the Play Store, Android asks for permission to install it.</p>
+    <h3>iPhone</h3>
+    <p class="text"><a class="button" href="app/">Open on iPhone</a></p>
+    <p class="text">Open this link in Safari, tap Share and choose “Add to Home Screen”. FitApp gets its own icon and opens like other apps. It also works on a computer.</p>
+    <p class="text">The exercises have not been reviewed by a trainer yet.</p>
+    <div class="state">
+      <div>
+        <h3>Working now</h3>
+        <ul>
+          <li>Account, profile, and deleting the account with all its data</li>
+          <li>Consent for health data, which you can withdraw</li>
+          <li>Which plates to put on each side of the bar for the weight of the set</li>
+          <li>Workout plans with days, exercises and targets</li>
+          <li>Workout log, history and records</li>
+          <li>Nutrition diary and targets</li>
+          <li>Friends, posts, challenges, blocking and reporting</li>
+        </ul>
+      </div>
+      <div class="todo">
+        <h3>Still to do</h3>
+        <ul>
+          <li>Testing on Android phones and iPhones</li>
+          <li>AI trainer</li>
+          <li>Final name</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band surface">
+  <div class="wrap split">
+    <div>
+      <h2>Built with Expo, TypeScript and Supabase</h2>
+      <p class="text">The same React Native code runs on Android and iOS. The data is in PostgreSQL, with rules in the database itself that decide who can read and change each row.</p>
+      <p class="text">There are automated tests for the app (Jest) and for the database rules (pgTAP).</p>
+    </div>
+    <div>
+      <h3>A project by Carlos Mendes</h3>
+      <p class="text">Support technician in Braga, Portugal. I developed FitApp with Claude Code. The code is in a private repository.</p>
+      <p class="text"><a href="https://www.linkedin.com/in/carlos-mendes67">Message me on LinkedIn</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>© 2026 Carlos Mendes. FitApp is a working name. The screens show sample data.</p>
+      <p>This page does not use cookies or analytics. It is hosted on GitHub Pages, which may record the IP address of its visitors.</p>
+      <p>3D figure made with MPFB (CC0). Barlow Condensed and Inter typefaces (OFL licence).</p>
+    </div>
+    <nav aria-label="Legal information and other projects">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/CarlosMendes67">GitHub</a>
+      <a href="https://carlosmendes67.github.io/site-imperium/">IMPERIUM</a>
+      <a href="https://carlosmendes67.github.io/">Portfolio</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+const exercicios = {
+  'back-squat': ['Barbell back squat', 'Also works hamstrings and glutes', 'quads'],
+  'barbell-bench-press': ['Barbell bench press', 'Also works shoulders and triceps', 'chest'],
+  'barbell-row': ['Barbell row', 'Also works biceps and forearms', 'back'],
+  'overhead-press': ['Barbell overhead press', 'Also works triceps', 'shoulders'],
+  'barbell-curl': ['Barbell curl', 'Also works forearms', 'biceps'],
+  'hip-thrust': ['Barbell hip thrust', 'Also works hamstrings', 'glutes'],
+};
+const $ = id => document.getElementById(id);
+const opcoes = document.querySelectorAll('[name=musculo]');
+let parado = matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('parado').remove();
+
+const escolhido = () => document.querySelector('[name=musculo]:checked').value;
+function mostrar() {
+  const slug = escolhido();
+  const [nome, tambem, musculo] = exercicios[slug];
+  const loop = `anim/${slug}.webp`;
+  if (parado) $('figura').src = `anim/${slug}-a.webp`;
+  else if (!$('figura').src.endsWith(loop)) {
+    $('figura').src = `anim/${slug}-a.webp`;
+    const carregar = new Image();
+    carregar.onload = () => { if (!parado && slug === escolhido()) $('figura').src = loop; };
+    carregar.src = loop;
+  }
+  $('figura').alt = `3D figure doing the ${nome.toLowerCase()}, with the ${musculo} in red`;
+  $('nome').textContent = nome;
+  $('tambem').textContent = tambem;
+  $('pausa').textContent = parado ? 'Play' : 'Stop';
+}
+opcoes.forEach(o => o.addEventListener('change', mostrar));
+$('pausa').addEventListener('click', () => { parado = !parado; mostrar(); });
+mostrar();
+</script>
+</body>
+</html>
